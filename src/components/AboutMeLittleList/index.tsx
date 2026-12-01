@@ -12,15 +12,20 @@ const AboutMeLittleList: React.FC = () => {
   return (
     <ul style={{ marginBottom: 0 }}>
       <li>
-        <GraduationIcon /> {t("education")}
-        <CompanyLink href="https://www.univille.edu.br/">Univille</CompanyLink>.
+        <GraduationIcon /> 
+        {t("education")}
+        <CompanyLink href="https://www.univille.edu.br/">Univille</CompanyLink>. 
+        {t("education_mba")}
+        <CompanyLink href="https://www.utfpr.edu.br/">UTFPR</CompanyLink>.
       </li>
       <li>
-        <WorkIcon /> {t("work")}
+        <WorkIcon /> 
+        {t("work")}
         <CompanyLink href="https://www.totvs.com/">TOTVS</CompanyLink>.
       </li>
       <li>
-        <LocationIcon /> {t("location")}
+        <LocationIcon /> 
+        {t("location")}
       </li>
     </ul>
   );
